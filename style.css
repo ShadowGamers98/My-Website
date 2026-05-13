@@ -5,30 +5,57 @@
 }
 
 body {
-  background: #111;
+  background: #08111f;
 }
 
 .Download {
-  background: white;
+  background: #0f172a;
+  color: #efe7eb;
   border: none;
   margin: 12px;
   margin-left: 12px;
   margin-right: 12px;
-  padding: 12px;
+  padding: 16px;
+  border: 1px solid #22304a;
+  font-size: 16px;
 }
 
 .psd {
   align-items: center;
   text-align: center;
-  margin: 5px;
-  color: white;
+  margin-left: 8px;
+  color: #efe7eb;
+  padding: 12px;
+  padding-right: 30px;
+  border: 1px solid #22304a;
+  background: #0f172a;
+  font-size: 16px;
+  transition: 3s;
+}
+
+.psd:hover {
+  transform: scale(1.02) translateX(-3px);
+  transition: 3s;
 }
 
 p {
   color: white;
   margin: 5px;
+  margin-left: 16px;
 }
 
-a {
+#d {
   display: none;
+}
+
+.btn {
+  background: #0f172a;
+  color: #efe7eb;
+  border: none;
+  margin: 12px;
+  margin-left: 8px;
+  margin-right: 8px;
+  padding: 12px;
+  border: 1px solid #22304a;
+  font-size: 16px;
 }
